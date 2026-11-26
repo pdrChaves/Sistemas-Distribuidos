@@ -1,0 +1,15 @@
+{
+    "configurations": [
+        {
+            "name": "Win32 (MinGW + MS-MPI)",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "C:/Program Files (x86)/Microsoft SDKs/MPI/Include"
+            ],
+            "compilerPath": "gcc",
+            "cStandard": "c17",
+            "intelliSenseMode": "windows-gcc-x64"
+        }
+    ],
+    "version": 4
+}
